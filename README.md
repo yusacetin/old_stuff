@@ -2,7 +2,7 @@
 
 Some of the stuff I made in high school or junior years in university.
 
-#### cmmc (Circular Modular Multiplication C++)
+### cmmc (Circular Modular Multiplication C++)
 
 That cool modular multiplication program written in C++ and SFML. Keys:
 
