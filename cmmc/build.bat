@@ -1,0 +1,1 @@
+g++ main.cpp -o main -I C:\\SFML\\include -L C:\\SFML\\lib -l sfml-graphics -l sfml-window -l sfml-system
